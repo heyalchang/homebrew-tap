@@ -6,12 +6,17 @@ class ServiceHub < Formula
   license "MIT"
 
   depends_on :macos
-  depends_on "node"
+  depends_on "node@24"
 
   def install
+    node = Formula["node@24"]
+    ENV.prepend_path "PATH", node.opt_bin
     system "npm", "install", *std_npm_args
-    bin.install_symlink libexec.glob("bin/*")
     pkg_dir = libexec/"lib/node_modules/@heyalchang/service-hub"
+    (bin/"service-hub").write <<~SH
+      #!/bin/bash
+      exec "#{node.opt_bin}/node" "#{pkg_dir}/dist/cli.js" "$@"
+    SH
     pkgshare.install_symlink pkg_dir/"skills", pkg_dir/"examples", pkg_dir/"README.md"
   end
 
