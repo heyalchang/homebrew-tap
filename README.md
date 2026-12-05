@@ -1,0 +1,28 @@
+# heyalchang/homebrew-tap
+
+Personal [Homebrew](https://brew.sh) tap for macOS command-line tools by [@heyalchang](https://github.com/heyalchang).
+
+## Usage
+
+Install a formula directly:
+
+```bash
+brew install heyalchang/tap/<formula>
+```
+
+Or tap once and install by name:
+
+```bash
+brew tap heyalchang/tap
+brew install <formula>
+```
+
+## Formulae
+
+| Formula | Description |
+| --- | --- |
+| [`grab-select`](https://github.com/heyalchang/grab-select) | Read the current text selection from any frontmost macOS app (AX-first, `⌘C` fallback) |
+
+## License
+
+MIT — see [LICENSE](LICENSE).
