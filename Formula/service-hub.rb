@@ -1,8 +1,8 @@
 class ServiceHub < Formula
   desc "Local service registry and health dashboard for always-on Mac apps"
   homepage "https://github.com/heyalchang/service-hub"
-  url "https://github.com/heyalchang/service-hub/releases/download/v1.4.1/heyalchang-service-hub-1.4.1.tgz"
-  sha256 "a16551db64c3af8a36fe3e2e45e25c79974092a555f1ed174d6aa7e211662459"
+  url "https://github.com/heyalchang/service-hub/releases/download/v1.4.2/heyalchang-service-hub-1.4.2.tgz"
+  sha256 "a794fa57e030547dae40830d9e1f01c8b3ced1a4e07648594c3384146aa4eb6b"
   license "MIT"
 
   depends_on :macos
