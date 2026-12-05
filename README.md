@@ -22,6 +22,7 @@ brew install <formula>
 | Formula | Description |
 | --- | --- |
 | [`grab-select`](https://github.com/heyalchang/grab-select) | Read the current text selection from any frontmost macOS app (AX-first, `⌘C` fallback) |
+| [`service-hub`](https://github.com/heyalchang/service-hub) | Local service registry and health dashboard for always-on Mac apps |
 
 ## License
 
