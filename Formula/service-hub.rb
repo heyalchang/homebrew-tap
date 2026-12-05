@@ -1,8 +1,8 @@
 class ServiceHub < Formula
   desc "Local service registry and health dashboard for always-on Mac apps"
   homepage "https://github.com/heyalchang/service-hub"
-  url "https://github.com/heyalchang/service-hub/releases/download/v1.4.0/heyalchang-service-hub-1.4.0.tgz"
-  sha256 "aeea79406b0df0e72e1a6620cf80833bd21d50fc37f20bcb566fc3fc9c68823a"
+  url "https://github.com/heyalchang/service-hub/releases/download/v1.4.1/heyalchang-service-hub-1.4.1.tgz"
+  sha256 "a16551db64c3af8a36fe3e2e45e25c79974092a555f1ed174d6aa7e211662459"
   license "MIT"
 
   depends_on :macos
@@ -22,17 +22,15 @@ class ServiceHub < Formula
 
   def caveats
     <<~EOS
-      To start the Service Hub dashboard (http://127.0.0.1:9100):
+      To start the Service Hub dashboard (http://127.0.0.1:9100) and link the
+      bundled skills (register-service, setup-caddy) into ~/.claude/skills and
+      ~/.codex/skills:
         service-hub service install
-
-      To give Claude Code or Codex the bundled skills (register-service, setup-caddy):
-        mkdir -p ~/.claude/skills   # or ~/.codex/skills
-        ln -sfn "#{opt_pkgshare}/skills/"* ~/.claude/skills/
 
       Optional: for local .test domains (including http://hub.test), run in Claude Code or Codex:
         /setup-caddy
 
-      Or ask your coding agent to finish setup using:
+      Docs:
         #{opt_pkgshare}/README.md
     EOS
   end
