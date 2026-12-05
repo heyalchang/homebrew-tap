@@ -23,17 +23,26 @@ class Tarmac < Formula
   end
 
   def caveats
-    <<~EOS
-      To run the Tarmac dashboard (http://localhost:9111) as a background service:
-        brew services start tarmac
+    if (HOMEBREW_PREFIX/"bin/service-hub").exist?
+      <<~EOS
+        Service Hub detected on this Mac.
+        Skip `brew services start tarmac` and ask your agent to register it instead:
+          /register-service tarmac #{opt_prefix}
 
-      Or if you use Service Hub, register `tarmac-server` via /register-service
-      instead of `brew services`.
+        CLI usage:
+          tarmac list
+          tarmac audit
+      EOS
+    else
+      <<~EOS
+        To run the Tarmac dashboard (http://localhost:9111) as a background service:
+          brew services start tarmac
 
-      CLI usage:
-        tarmac list
-        tarmac audit
-    EOS
+        CLI usage:
+          tarmac list
+          tarmac audit
+      EOS
+    end
   end
 
   service do
