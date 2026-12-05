@@ -5,6 +5,12 @@ class ServiceHub < Formula
   sha256 "a794fa57e030547dae40830d9e1f01c8b3ced1a4e07648594c3384146aa4eb6b"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/heyalchang/service-hub/releases/download/v1.4.2"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, all: "780536d2479124983e8ddb91ba4bcc7ffdd51adf487df8d0db37823d6bc243d5"
+  end
+
   depends_on :macos
   depends_on "node@24"
 
