@@ -23,6 +23,7 @@ brew install <formula>
 | --- | --- |
 | [`grab-select`](https://github.com/heyalchang/grab-select) | Read the current text selection from any frontmost macOS app (AX-first, `⌘C` fallback) |
 | [`service-hub`](https://github.com/heyalchang/service-hub) | Local service registry and health dashboard for always-on Mac apps |
+| [`tarmac`](https://github.com/heyalchang/tarmac) | Launchd agent dashboard, health auditor, and CLI for macOS |
 
 ## License
 
