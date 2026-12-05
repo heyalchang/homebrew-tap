@@ -29,6 +29,9 @@ class Tarmac < Formula
         Skip `brew services start tarmac` and ask your agent to register it instead:
           /register-service tarmac #{opt_prefix}
 
+        After `brew upgrade tarmac`, restart the service:
+          launchctl kickstart -k "gui/$(id -u)/com.$(whoami).tarmac"
+
         CLI usage:
           tarmac list
           tarmac audit

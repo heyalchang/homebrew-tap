@@ -30,6 +30,9 @@ class ServiceHub < Formula
       Optional: for local .test domains (including http://hub.test), run in Claude Code or Codex:
         /setup-caddy
 
+      After `brew upgrade service-hub`, restart the hub:
+        launchctl kickstart -k "gui/$(id -u)/io.github.heyalchang.service-hub"
+
       Docs:
         #{opt_pkgshare}/README.md
     EOS
