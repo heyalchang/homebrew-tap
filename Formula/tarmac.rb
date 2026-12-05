@@ -41,7 +41,7 @@ class Tarmac < Formula
     keep_alive true
     log_path var/"log/tarmac.stdout.log"
     error_log_path var/"log/tarmac.stderr.log"
-    environment_variables PATH: "#{Formula["node@24"].opt_bin}:#{HOMEBREW_PREFIX}/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+    environment_variables PATH: "#{formula_opt_bin("node@24")}:#{HOMEBREW_PREFIX}/bin:/usr/bin:/bin:/usr/sbin:/sbin"
   end
 
   test do
