@@ -38,6 +38,11 @@ class Tarmac < Formula
         To run the Tarmac dashboard (http://localhost:9111) as a background service:
           brew services start tarmac
 
+        Optional: if you want managed ports, a health dashboard, and .test domains
+        for your local Mac services, you can install Service Hub instead and
+        register tarmac with /register-service:
+          brew install heyalchang/tap/service-hub
+
         CLI usage:
           tarmac list
           tarmac audit
