@@ -29,6 +29,9 @@ class ServiceHub < Formula
         mkdir -p ~/.claude/skills   # or ~/.codex/skills
         ln -sfn "#{opt_pkgshare}/skills/"* ~/.claude/skills/
 
+      Optional: for local .test domains (including http://hub.test), run in Claude Code or Codex:
+        /setup-caddy
+
       Or ask your coding agent to finish setup using:
         #{opt_pkgshare}/README.md
     EOS
